@@ -4,7 +4,7 @@ Ein Adventskalender als einzelne Webseite (`index.html`), veröffentlicht mit Gi
 
 - Jedes Türchen öffnet sich erst am jeweiligen Tag im Dezember.
 - Die Inhalte der Türchen sind mit einem Code verschlüsselt (AES-GCM, Schlüssel per PBKDF2 aus dem Code). Ohne Code sind sie nicht lesbar.
-- Die Seite schaltet beim ersten Tippen in den Vollbildmodus. Als App auf dem Startbildschirm (`manifest.webmanifest`, Symbole `icon-*.png`) öffnet sie sich direkt ohne Browserleiste.
+- Als App auf dem Startbildschirm (`manifest.webmanifest`, Symbole `icon-*.png`) öffnet sich die Seite ohne Browserleiste. Die Spiele laufen direkt im Türli-Fenster.
 
 ## Aktualisieren
 
