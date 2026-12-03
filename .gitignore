@@ -1,0 +1,13 @@
+# Geheim: Code für die Türchen und private Sicherungen
+passwort.txt
+privat/
+
+# Systemdateien
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Temporäre Dateien
+*.tmp
+*.bak
+~$*

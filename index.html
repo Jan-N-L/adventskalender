@@ -1,0 +1,1488 @@
+<!DOCTYPE html>
+<html lang="gsw">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Adväntskaländer</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🐢</text></svg>">
+
+<!-- Die Inhalte der Türchen sind mit einem Code verschlüsselt. -->
+<script>// @@INHALT_START
+const EINSTELLUNGEN = {"fuer":"Céline","von":"dis Schnäggli","jahr":2026};
+
+const TUERCHEN_VERSCHLUESSELT = {"v":1,"iter":300000,"salt":"8YRSCqgxzGcuE75C2Vy2mQ==","iv":"p+PK4oou+7TyJ+4p","daten":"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"};
+// @@INHALT_ENDE
+</script>
+<!-- ======================= ENDE INHALT ======================= -->
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --nacht-1:#0c1630; --nacht-2:#1a2a50;
+  --gold:#f2c66d; --gold-dunkel:#b8862d;
+  --rot:#b3263b; --tanne:#1f6b4a; --rose:#c45a72; --blau:#2c4a7c;
+  --papier:#fff8ef; --tinte:#2a2230; --schnee:#f5f8ff;
+}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{
+  min-height:100vh;
+  font-family:"Nunito",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--schnee);
+  background:
+    radial-gradient(900px 420px at 50% -8%, rgba(196,90,114,.38), transparent 65%),
+    radial-gradient(600px 300px at 90% 100%, rgba(242,198,109,.10), transparent 70%),
+    linear-gradient(180deg,var(--nacht-1) 0%,var(--nacht-2) 75%,#22355f 100%);
+  overflow-x:hidden;
+}
+#schnee{position:fixed;inset:0;pointer-events:none;z-index:0}
+main,header,footer{position:relative;z-index:1}
+
+/* ---------- Kopf ---------- */
+header{text-align:center;padding:36px 20px 4px}
+.fuer{margin:0;font-size:.85rem;letter-spacing:.22em;text-transform:uppercase;color:var(--gold);font-weight:700}
+.fuer svg{width:.9em;height:.9em;vertical-align:-.08em;fill:var(--rose)}
+h1{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:clamp(2.2rem,8vw,3.7rem);line-height:1.05;margin:.18em 0 .12em;letter-spacing:-.01em}
+h1 span{color:var(--gold)}
+.unterzeile{margin:0;opacity:.85;font-size:1rem}
+
+/* ---------- Schildkröten-Weg ---------- */
+.weg{max-width:760px;margin:22px auto 4px;padding:0 18px}
+.spur{position:relative;height:96px}
+.spur-boden{
+  position:absolute;left:0;right:0;bottom:0;height:20px;border-radius:12px;
+  background:linear-gradient(180deg,#ffffff,#dfe8f7);
+  box-shadow:0 4px 14px rgba(0,0,0,.25);
+}
+.spur-boden::before{
+  content:"";position:absolute;left:14px;right:70px;top:8px;height:3px;
+  background:repeating-linear-gradient(90deg,rgba(44,74,124,.35) 0 8px,transparent 8px 16px);
+  border-radius:2px;
+}
+.schildi{
+  --p:0;
+  position:absolute;bottom:10px;width:92px;height:56px;
+  left:calc((100% - 92px - 64px) * var(--p));
+  transition:left 2.4s cubic-bezier(.3,.6,.2,1);
+}
+.schildi svg{width:100%;height:100%;display:block;animation:watscheln 1.1s ease-in-out infinite;transform-origin:50% 100%}
+@keyframes watscheln{0%,100%{transform:translateY(0) rotate(0)}25%{transform:translateY(-2px) rotate(-1.5deg)}75%{transform:translateY(-1px) rotate(1.5deg)}}
+.baum{position:absolute;right:0;bottom:12px;width:64px;height:84px}
+.baum svg{width:100%;height:100%;display:block}
+.weg-text{text-align:center;margin:12px 0 0;font-weight:600;font-size:1.02rem}
+.weg-text strong{color:var(--gold)}
+
+/* ---------- Kalender ---------- */
+.kalender-wrap{container-type:inline-size;max-width:1000px;margin:20px auto 30px;padding:0 14px}
+.kalender{
+  --sp:4;--gap:10px;
+  display:grid;grid-template-columns:repeat(var(--sp),1fr);gap:var(--gap);
+  grid-auto-rows:84px;
+  grid-auto-rows:calc((100cqi - (var(--sp) - 1) * var(--gap)) / var(--sp));
+  grid-auto-flow:dense;
+}
+@container (min-width:680px){ .kalender{--sp:7;--gap:14px} }
+
+.tuer{
+  position:relative;border:0;padding:0;margin:0;background:none;cursor:pointer;
+  perspective:1400px;border-radius:14px;font:inherit;color:inherit;
+  -webkit-tap-highlight-color:transparent;
+}
+.tuer.breit{grid-column:span 2}
+.tuer.gross{grid-column:span 2;grid-row:span 2;perspective:2400px}
+.tuer:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+
+.innen{
+  position:absolute;inset:0;border-radius:14px;display:grid;place-items:center;
+  background:radial-gradient(circle at 50% 40%,#fffaf2,#efdcc1);
+  box-shadow:inset 0 0 0 2px rgba(184,134,45,.55),inset 0 8px 18px rgba(0,0,0,.22);
+}
+.innen svg{width:42%;height:42%;fill:var(--rot)}
+.tuer.gross .innen svg{width:78%;height:60%}
+
+.klappe{
+  position:absolute;inset:0;border-radius:14px;transform-style:preserve-3d;
+  transform-origin:left center;transition:transform .95s cubic-bezier(.25,.8,.25,1);
+}
+.vorne,.hinten{
+  position:absolute;inset:0;border-radius:14px;backface-visibility:hidden;-webkit-backface-visibility:hidden;
+}
+.vorne{
+  background:
+    radial-gradient(circle at 30% 20%,rgba(255,255,255,.18),transparent 55%),
+    var(--farbe);
+  box-shadow:0 6px 16px rgba(0,0,0,.35),inset 0 0 0 1.5px rgba(242,198,109,.55),inset 0 0 0 6px rgba(255,255,255,.04);
+  display:grid;place-items:center;
+}
+.hinten{
+  transform:rotateY(180deg);
+  background:linear-gradient(90deg,rgba(0,0,0,.25),rgba(0,0,0,.05)),var(--farbe);
+  box-shadow:inset 0 0 0 1.5px rgba(242,198,109,.35);
+}
+.nummer{
+  font-family:"Fraunces",Georgia,serif;font-weight:600;color:var(--gold);
+  font-size:clamp(1.3rem,5.5cqi,2.1rem);
+  text-shadow:0 2px 0 rgba(0,0,0,.25);
+}
+@container (min-width:680px){ .nummer{font-size:clamp(1.3rem,3.2cqi,2.2rem)} }
+.tuer.gross .nummer{font-size:clamp(2.6rem,12cqi,4.6rem)}
+@container (min-width:680px){ .tuer.gross .nummer{font-size:clamp(2.6rem,7cqi,4.8rem)} }
+.deko{position:absolute;top:8px;right:8px;width:14px;height:14px;color:rgba(255,255,255,.55);fill:currentColor}
+.tuer.gross .deko{width:20px;height:20px;top:12px;right:12px}
+.knauf{position:absolute;right:9px;top:50%;width:6px;height:6px;margin-top:-3px;border-radius:50%;background:var(--gold);opacity:.8}
+
+.tuer.zu .vorne{filter:saturate(.8) brightness(.9)}
+.tuer.heute .vorne{animation:gluehen 2.4s ease-in-out infinite}
+@keyframes gluehen{
+  0%,100%{box-shadow:0 6px 16px rgba(0,0,0,.35),inset 0 0 0 1.5px rgba(242,198,109,.55),0 0 0 0 rgba(242,198,109,0)}
+  50%{box-shadow:0 6px 16px rgba(0,0,0,.35),inset 0 0 0 2px rgba(242,198,109,.95),0 0 22px 4px rgba(242,198,109,.55)}
+}
+.tuer.offen{z-index:2}
+.tuer.offen .klappe{transform:rotateY(-80deg);pointer-events:none}
+.tuer.wackeln .klappe{animation:wackeln .45s ease}
+@keyframes wackeln{0%,100%{transform:rotate(0)}20%{transform:rotate(-3deg)}40%{transform:rotate(3deg)}60%{transform:rotate(-2deg)}80%{transform:rotate(2deg)}}
+
+/* ---------- Herzen ---------- */
+.herzchen{
+  position:fixed;z-index:50;pointer-events:none;color:var(--rose);font-size:18px;line-height:1;
+  animation:fliegen 1.3s ease-out forwards;
+}
+@keyframes fliegen{
+  0%{transform:translate(-50%,-50%) scale(.4);opacity:0}
+  15%{opacity:1}
+  100%{transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) scale(1.1) rotate(var(--r));opacity:0}
+}
+
+/* ---------- Hinweis ---------- */
+.hinweis{
+  position:fixed;left:50%;bottom:22px;transform:translate(-50%,30px);opacity:0;z-index:60;
+  background:var(--papier);color:var(--tinte);padding:12px 18px;border-radius:14px;
+  box-shadow:0 10px 30px rgba(0,0,0,.4);font-weight:600;max-width:min(92vw,420px);text-align:center;
+  transition:opacity .25s,transform .25s;pointer-events:none;
+}
+.hinweis.zeigen{opacity:1;transform:translate(-50%,0)}
+
+/* ---------- Fenster ---------- */
+dialog{border:0;padding:0;background:transparent;width:min(560px,92vw);max-width:none;color:var(--tinte);overflow:visible}
+dialog::backdrop{background:rgba(8,12,28,.72);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px)}
+.karte{
+  position:relative;background:var(--papier);border-radius:20px;padding:34px 24px 24px;
+  box-shadow:0 20px 60px rgba(0,0,0,.5);max-height:86vh;overflow:auto;
+  animation:auf .45s cubic-bezier(.2,.8,.2,1);
+}
+.karte::before{
+  content:"";position:absolute;left:0;right:0;top:0;height:9px;border-radius:20px 20px 0 0;
+  background:repeating-linear-gradient(45deg,var(--rot) 0 10px,#fff 10px 20px);
+}
+@keyframes auf{from{transform:translateY(18px) scale(.96);opacity:0}to{transform:none;opacity:1}}
+.schliessen{
+  position:absolute;top:18px;right:14px;width:40px;height:40px;border-radius:50%;border:0;
+  background:#f1e4d3;color:var(--tinte);font-size:1.5rem;line-height:1;cursor:pointer;
+}
+.schliessen:focus-visible,.knopf:focus-visible{outline:3px solid var(--gold-dunkel);outline-offset:2px}
+.karte-tag{margin:0 0 6px;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--rot);font-weight:700;padding-right:44px}
+.karte-titel{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:1.75rem;line-height:1.15;margin:0 0 16px;padding-right:40px}
+.karte-inhalt p{line-height:1.65;margin:0 0 12px;font-size:1.06rem}
+.karte-inhalt ul{list-style:none;padding:0;margin:0 0 14px}
+.karte-inhalt li{position:relative;padding-left:28px;margin:0 0 10px;line-height:1.55;font-size:1.04rem}
+.karte-inhalt li svg{position:absolute;left:0;top:.28em;width:17px;height:17px;fill:var(--rose)}
+
+.karte-inhalt figure{margin:0 0 14px}
+.karte-inhalt img{width:100%;max-height:60vh;object-fit:cover;border-radius:12px;display:block;box-shadow:0 6px 18px rgba(0,0,0,.18)}
+.foto-fehlt{border:2px dashed #d9c3a3;border-radius:12px;padding:20px;text-align:center;color:#7a6a5a;font-size:.95rem}
+.foto-fehlt svg{width:110px;height:68px;display:block;margin:0 auto 8px}
+
+.song{display:flex;align-items:center;gap:14px;background:#f3e7d6;border-radius:14px;padding:14px;margin:4px 0 14px}
+.song-icon{flex:0 0 46px;height:46px;border-radius:50%;background:var(--tanne);display:grid;place-items:center}
+.song-icon svg{width:22px;height:22px;color:#fff}
+.song strong{display:block;font-size:1.05rem}
+.song span{color:#6b5d50;font-size:.95rem}
+
+.knopf{
+  display:inline-block;border:0;border-radius:999px;padding:11px 20px;cursor:pointer;
+  background:var(--rot);color:#fff;font:inherit;font-weight:700;text-decoration:none;
+  box-shadow:0 4px 12px rgba(179,38,59,.3);
+}
+.knopf:hover{filter:brightness(1.08)}
+
+.gutschein{
+  position:relative;border:2px dashed var(--gold-dunkel);border-radius:16px;padding:22px 20px;text-align:center;
+  background:radial-gradient(circle at 50% 0%,#fff3d6,#fbe7c3);
+}
+.gutschein::before,.gutschein::after{
+  content:"";position:absolute;top:50%;width:22px;height:22px;margin-top:-11px;border-radius:50%;background:var(--papier);
+}
+.gutschein::before{left:-12px}.gutschein::after{right:-12px}
+.gutschein-label{display:block;font-size:.8rem;letter-spacing:.3em;text-transform:uppercase;color:var(--gold-dunkel);font-weight:700;margin-bottom:8px}
+.gutschein p{margin:0 0 10px}
+.gutschein .klein{font-size:.88rem;color:#6b5d50;margin:0}
+
+.frage{font-weight:700}
+.antwort{background:#eef6ef;border-left:4px solid var(--tanne);padding:12px 14px;border-radius:8px}
+
+.schildi-gross{width:150px;height:92px;display:block;margin:-6px auto 10px}
+
+footer{text-align:center;padding:10px 20px 34px;opacity:.7;font-size:.9rem}
+footer svg{width:.9em;height:.9em;vertical-align:-.08em;fill:var(--rose)}
+
+
+/* ---------- Sprachnachricht ---------- */
+.ton{display:flex;align-items:center;gap:12px;background:#f3e7d6;border-radius:16px;padding:12px 14px;margin:4px 0 14px}
+.ton-knopf{flex:none;width:54px;height:54px;border-radius:50%;border:0;background:var(--rot);color:#fff;display:grid;place-items:center;cursor:pointer;box-shadow:0 4px 12px rgba(179,38,59,.35)}
+.ton-knopf svg{width:24px;height:24px}
+.ton-knopf:focus-visible{outline:3px solid var(--gold-dunkel);outline-offset:2px}
+.ton-welle{flex:1;display:flex;align-items:center;gap:2px;height:42px;cursor:pointer;min-width:0}
+.ton-welle i{flex:1;min-width:2px;border-radius:2px;background:#cdb89c}
+.ton-welle i.gespielt{background:var(--rot)}
+.ton-zeit{flex:none;font-size:.85rem;color:#6b5d50;font-variant-numeric:tabular-nums;min-width:2.8em;text-align:right}
+.ton-fehlt{border:2px dashed #d9c3a3;border-radius:12px;padding:18px;text-align:center;color:#7a6a5a;font-size:.95rem;margin-bottom:14px}
+
+/* ---------- Spiel ---------- */
+.spiel{position:relative;border-radius:14px;overflow:hidden;margin:4px 0 14px;background:#0c1630;min-height:260px}
+.spiel canvas{display:block;width:100%;touch-action:none;cursor:pointer}
+.spiel-stand{position:absolute;top:10px;left:12px;color:#fff;font-weight:700;background:rgba(0,0,0,.3);padding:4px 12px;border-radius:999px;font-size:.95rem}
+.spiel-overlay{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:18px;background:rgba(12,22,48,.74);color:#fff;overflow:auto}
+.spiel-overlay[hidden]{display:none}
+.spiel-overlay p{margin:0 0 10px;line-height:1.5}
+.spiel-overlay .klein{opacity:.85;font-size:.92rem;max-width:330px}
+.spiel-overlay .gross{font-weight:700;font-size:1.1rem;max-width:330px}
+.spiel-overlay.spiel-gewonne{background:rgba(12,22,48,.88);justify-content:flex-start}
+.gschafft{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:1.9rem;color:var(--gold);margin:4px 0 6px!important}
+.botschaft{background:var(--papier);color:var(--tinte);border-radius:14px;padding:14px 16px 4px;margin:4px 0 14px;text-align:left;max-width:420px;width:100%}
+
+
+/* ---------- Memory ---------- */
+.memory{margin:4px 0 14px}
+.memory-kopf{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:10px;font-weight:700;color:#6b5d50;font-size:.95rem}
+.memory-feld{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.mkarte{position:relative;aspect-ratio:1;border:0;padding:0;background:none;cursor:pointer;perspective:600px;border-radius:12px;font:inherit}
+.mkarte:focus-visible{outline:3px solid var(--gold-dunkel);outline-offset:2px}
+.mkarte-in{position:absolute;inset:0;border-radius:12px;transform-style:preserve-3d;transition:transform .45s cubic-bezier(.3,.7,.3,1)}
+.mkarte.offen .mkarte-in{transform:rotateY(180deg)}
+.mkarte-rueck,.mkarte-vorn{position:absolute;inset:0;border-radius:12px;display:grid;place-items:center;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.mkarte-rueck{background:radial-gradient(circle at 30% 25%,rgba(255,255,255,.2),transparent 55%),repeating-linear-gradient(45deg,#b3263b 0 8px,#a51f33 8px 16px);box-shadow:inset 0 0 0 2px rgba(242,198,109,.65),0 3px 8px rgba(0,0,0,.2)}
+.mkarte-rueck svg{width:34%;height:34%;fill:var(--gold)}
+.mkarte-vorn{transform:rotateY(180deg);background:#fffaf2;box-shadow:inset 0 0 0 2px #e6d3b5,0 3px 8px rgba(0,0,0,.15)}
+.mkarte-vorn svg{width:74%;height:74%}
+.mkarte.gfunde .mkarte-vorn{background:#f0f8f1;box-shadow:inset 0 0 0 3px var(--tanne),0 3px 8px rgba(0,0,0,.15)}
+.mkarte.gfunde .mkarte-in{animation:poppe .45s ease}
+@keyframes poppe{0%,100%{transform:rotateY(180deg) scale(1)}50%{transform:rotateY(180deg) scale(1.08)}}
+.memory-ende{background:#fff3d6;border:2px solid var(--gold);border-radius:14px;padding:14px 16px;margin-top:14px;text-align:center}
+.memory-ende[hidden]{display:none}
+.memory-ende .gschafft{color:var(--rot)}
+.memory-ende .klein{color:#6b5d50;font-size:.92rem;margin:0 0 10px}
+.memory-ende .botschaft-text{text-align:left;margin-bottom:6px}
+
+
+/* ---------- Termin ---------- */
+.termin{margin-top:18px;padding:16px;border-radius:16px;background:#eef6ef;border:2px solid #cfe5d4}
+.termin h3{font-family:"Fraunces",Georgia,serif;font-weight:600;font-size:1.25rem;margin:0 0 4px;color:var(--tanne)}
+.termin .klein{font-size:.95rem;color:#4f5f53;margin:0 0 12px}
+.termin-raster{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:14px;align-items:end}
+.termin label{display:block;font-weight:700;font-size:.92rem;color:var(--tinte)}
+.termin input{display:block;width:100%;min-width:0;margin-top:4px;min-height:46px;font:16px "Nunito",sans-serif;padding:9px 10px;border:2px solid #cfe5d4;border-radius:10px;background:#fff;color:var(--tinte)}
+.termin input:focus{outline:none;border-color:var(--tanne);box-shadow:0 0 0 3px rgba(31,107,74,.18)}
+.termin .knopf{background:var(--tanne);box-shadow:0 4px 12px rgba(31,107,74,.3)}
+.termin-raster .ganz{grid-column:1/-1}
+.termin-fehler{color:var(--rot);font-weight:700;font-size:.95rem;margin:10px 0 0}
+.termin-ok{color:var(--tanne);font-weight:700;font-size:.95rem;margin:10px 0 0}
+.termin-weg{display:flex;flex-wrap:wrap;align-items:center;gap:2px 16px;margin-top:10px;font-size:.95rem;color:#4f5f53}
+.termin-weg a,.termin-weg button{color:var(--tanne);font:700 .95rem "Nunito",sans-serif;background:none;border:0;padding:8px 0;min-height:40px;text-decoration:underline;cursor:pointer}
+.termin-fehler[hidden],.termin-ok[hidden],.termin-weg[hidden]{display:none}
+
+/* ---------- Termin-Seite (Link aus der Nachricht) ---------- */
+body.termin-modus header,body.termin-modus main,body.termin-modus footer{display:none}
+.termin-seite{position:relative;z-index:1;max-width:520px;margin:0 auto;padding:48px 16px}
+.termin-seite[hidden]{display:none}
+.termin-karte{position:relative;background:var(--papier);color:var(--tinte);border-radius:20px;padding:34px 24px 24px;box-shadow:0 20px 60px rgba(0,0,0,.5);overflow:hidden}
+.termin-karte::before{content:"";position:absolute;left:0;right:0;top:0;height:9px;background:repeating-linear-gradient(45deg,var(--rot) 0 10px,#fff 10px 20px)}
+.ts-wann{font-weight:700;font-size:1.15rem;margin:0 0 8px}
+.ts-text{color:#6b5d50;margin:0 0 18px}
+.ts-knoepfe{display:flex;flex-direction:column;gap:10px}
+.ts-knoepfe .knopf{text-align:center}
+.ts-knoepfe .knopf.zweit{background:var(--papier2,#f3e6d2);color:var(--tinte);box-shadow:none}
+.ts-hilfe{font-size:.92rem;color:#6b5d50;margin:14px 0 0;line-height:1.5}
+.ts-zrugg{display:inline-block;margin-top:16px;color:var(--rot);font-weight:700}
+
+
+/* ---------- Vollbild für Spiele ---------- */
+.vollbild-zu{display:none;position:absolute;top:max(12px,env(safe-area-inset-top));right:max(12px,env(safe-area-inset-right));z-index:6;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.92);color:#2a2230;font-size:1.6rem;line-height:1;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.3)}
+.vollbild > .vollbild-zu{display:grid;place-items:center}
+.vollbild{margin:0!important;border-radius:0!important;background:linear-gradient(180deg,#0c1630,#22355f)!important}
+.vollbild-ersatz{position:fixed!important;inset:0!important;z-index:1000;width:100vw!important;height:100vh!important;height:100dvh!important}
+.spiel.vollbild{width:100%;height:100%}
+.memory{position:relative}
+.memory > .spiel-overlay{border-radius:14px}
+.memory.vollbild{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:60px 16px 16px;overflow:auto;width:100%;height:100%;--brite:min(92vw,calc((100vh - 150px) * 4 / var(--zeilen,4)),640px)}
+.memory.vollbild .memory-kopf{color:#fff;width:var(--brite)}
+.memory.vollbild .memory-feld{width:var(--brite)}
+.memory.vollbild .memory-ende{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:min(90vw,440px);max-height:86vh;overflow:auto;margin:0;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+
+/* ---------- Song-Box als Link ---------- */
+.song > div{min-width:0}
+.song-link{color:inherit;text-decoration:none;cursor:pointer;transition:transform .15s,box-shadow .15s}
+.song-link:hover{box-shadow:0 4px 14px rgba(0,0,0,.12)}
+.song-link:active{transform:scale(.98)}
+.song-link:focus-visible{outline:3px solid var(--gold-dunkel);outline-offset:2px}
+.song-play{margin-left:auto;flex:none;width:36px;height:36px;border-radius:50%;background:#fff;display:grid;place-items:center;color:var(--tanne)}
+.song-play svg{width:16px;height:16px}
+.knopf-mitte{text-align:center;margin:0 0 12px}
+
+/* ---------- Link-Karten ---------- */
+.link-karte{display:flex;align-items:center;gap:12px;margin:4px 0 14px;padding:12px 14px;border-radius:14px;background:#fff;border:2px solid #e6d3b5;color:var(--tinte);text-decoration:none;text-align:left;box-shadow:0 3px 10px rgba(0,0,0,.08)}
+.link-karte:hover{border-color:var(--tanne)}
+.link-karte:focus-visible{outline:3px solid var(--gold-dunkel);outline-offset:2px}
+.link-icon{flex:none;width:42px;height:42px;border-radius:50%;background:var(--tanne);display:grid;place-items:center}
+.link-icon svg{width:20px;height:20px;color:#fff}
+.link-text{flex:1;min-width:0}
+.link-text strong{display:block;line-height:1.3;overflow-wrap:anywhere}
+.link-text span{display:block;font-size:.88rem;color:#6b5d50;overflow-wrap:anywhere}
+.link-pfeil{flex:none;font-size:1.7rem;line-height:1;color:var(--tanne)}
+
+/* ---------- WhatsApp-Knopf ---------- */
+.wa-box{text-align:center;margin:18px 0 4px}
+.wa-knopf{display:inline-flex;align-items:center;gap:10px;background:#1f8f55;box-shadow:0 4px 12px rgba(31,143,85,.35)}
+.wa-knopf svg{width:20px;height:20px}
+.wa-box .klein{font-size:.9rem;color:#6b5d50;margin:10px 0 0}
+.dauer-info{font-size:.92rem;color:#4f5f53;margin:-4px 0 12px}
+
+
+/* ---------- Code-Schutz ---------- */
+.code-form{display:block}
+.code-form p{margin:0 0 12px}
+.code-form .tipp{background:#fff3d6;border-radius:10px;padding:10px 12px;font-size:.95rem}
+.code-form input[type=password],.code-form input[type=text]{display:block;width:100%;min-height:50px;margin:4px 0 10px;font:18px "Nunito",sans-serif;padding:10px 12px;border:2px solid #e2d0b5;border-radius:12px;background:#fff;color:var(--tinte)}
+.code-form input:focus{outline:none;border-color:var(--rot);box-shadow:0 0 0 3px rgba(179,38,59,.18)}
+.code-form label.zeile{display:flex;align-items:center;gap:10px;min-height:40px;font-size:.95rem;cursor:pointer}
+.code-form label.zeile input{width:20px;height:20px;accent-color:var(--tanne)}
+.code-form .knopf{margin-top:10px}
+.code-form .klein{font-size:.9rem;color:#6b5d50;margin:4px 0 0}
+.code-form .knopf:disabled{opacity:.6;cursor:default}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+
+<!-- Grafiken -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <symbol id="schildi" viewBox="0 0 136 84">
+      <!-- hintere Beine -->
+      <ellipse cx="44" cy="68" rx="7" ry="7" fill="#5f9f50"/>
+      <ellipse cx="92" cy="68" rx="7" ry="7" fill="#5f9f50"/>
+      <!-- Schwanz -->
+      <path d="M20 60 Q8 62 6 56 Q13 57 20 54 Z" fill="#7cc06a"/>
+      <!-- vordere Beine -->
+      <ellipse cx="32" cy="70" rx="8" ry="7.5" fill="#7cc06a"/>
+      <ellipse cx="82" cy="70" rx="8" ry="7.5" fill="#7cc06a"/>
+      <!-- Hals und Kopf -->
+      <ellipse cx="104" cy="55" rx="11" ry="7.5" fill="#7cc06a"/>
+      <circle cx="115" cy="46" r="13" fill="#8ed07b"/>
+      <circle cx="120" cy="42" r="2.8" fill="#1f2a24"/>
+      <circle cx="121" cy="41" r="1" fill="#fff"/>
+      <ellipse cx="121.5" cy="50" rx="3.2" ry="2.1" fill="#f29aa6" opacity=".85"/>
+      <path d="M115 51 Q118.5 54 122.5 51" stroke="#1f2a24" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+      <!-- Mütze -->
+      <path d="M103 38 C104 27 107 19 98 13 C112 11 124 20 127 34 Z" fill="#c8283e"/>
+      <path d="M101.5 37.5 Q114 31 128 34" stroke="#fff" stroke-width="6" fill="none" stroke-linecap="round"/>
+      <circle cx="97" cy="13" r="4.5" fill="#fff"/>
+      <!-- Panzer -->
+      <path d="M18 62 C18 30 40 15 61 15 C83 15 104 30 104 62 Z" fill="#3f8f55"/>
+      <polygon points="61,24 73,31 73,45 61,52 49,45 49,31" fill="#5aac6b"/>
+      <polygon points="43,30 49,33 49,47 40,54 28,53 30,40" fill="#5aac6b"/>
+      <polygon points="79,30 92,40 94,53 82,54 73,47 73,33" fill="#5aac6b"/>
+      <path d="M30 26 Q61 6 92 26" stroke="#6dbb7c" stroke-width="2" fill="none" opacity=".6"/>
+      <rect x="14" y="58" width="94" height="9" rx="4.5" fill="#2f7444"/>
+      <!-- Schal -->
+      <path d="M99 50 Q106 56 112 55" stroke="#f2c66d" stroke-width="4" fill="none" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="i-herz" viewBox="0 0 24 24"><path d="M12 21s-7.5-4.6-9.6-9.2C.9 8.5 2.8 4.5 6.6 4.5c2.2 0 3.7 1.2 5.4 3.1 1.7-1.9 3.2-3.1 5.4-3.1 3.8 0 5.7 4 4.2 7.3C19.5 16.4 12 21 12 21z"/></symbol>
+    <symbol id="i-stern" viewBox="0 0 24 24"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.7 1.6 7L12 17.3 5.8 21l1.6-7L2 9.2l7.1-.6z"/></symbol>
+    <symbol id="i-flocke" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"><path d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7"/><path d="M9 3.5l3 2.2 3-2.2M9 20.5l3-2.2 3 2.2"/></g></symbol>
+    <symbol id="i-note" viewBox="0 0 24 24"><path d="M9 18V5l11-2v13" stroke="currentColor" stroke-width="2" fill="none" stroke-linejoin="round"/><circle cx="6.5" cy="18" r="3" fill="currentColor"/><circle cx="17.5" cy="16" r="3" fill="currentColor"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><rect x="6.5" y="5" width="4" height="14" rx="1" fill="currentColor"/><rect x="13.5" y="5" width="4" height="14" rx="1" fill="currentColor"/></symbol>
+    <symbol id="m-grittibaenz" viewBox="0 0 64 64"><path d="M32 5a9 9 0 0 1 6.6 15.1c3.6 1 6.8 2.7 9.8 5a4 4 0 0 1-4.8 6.4L40 29v9l6.6 12.2a4.2 4.2 0 0 1-7.4 4L32 44l-7.2 10.2a4.2 4.2 0 0 1-7.4-4L24 38v-9l-3.6 2.5a4 4 0 0 1-4.8-6.4c3-2.3 6.2-4 9.8-5A9 9 0 0 1 32 5z" fill="#d99a52" stroke="#b5733a" stroke-width="2" stroke-linejoin="round"/><circle cx="28.6" cy="13" r="1.7" fill="#4a2a18"/><circle cx="35.4" cy="13" r="1.7" fill="#4a2a18"/><path d="M28.5 17.2q3.5 2.6 7 0" stroke="#4a2a18" stroke-width="1.6" fill="none" stroke-linecap="round"/><circle cx="32" cy="27" r="2.1" fill="#4a2a18"/><circle cx="32" cy="34" r="2.1" fill="#4a2a18"/><path d="M26 22.5q6 3 12 0" stroke="#fff" stroke-width="1.6" fill="none" stroke-linecap="round" opacity=".85"/></symbol>
+    <symbol id="m-stern" viewBox="0 0 64 64"><path d="M32 5l7.9 16 17.6 2.6-12.7 12.4 3 17.5L32 45.2l-15.8 8.3 3-17.5L6.5 23.6l17.6-2.6z" fill="#f2c66d" stroke="#d39f35" stroke-width="2" stroke-linejoin="round"/><path d="M25 22l3.5-6.5" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".75"/><circle cx="54" cy="10" r="2" fill="#f2c66d"/><circle cx="10" cy="50" r="1.6" fill="#f2c66d"/></symbol>
+    <symbol id="m-baum" viewBox="0 0 64 64"><rect x="28" y="50" width="8" height="9" rx="1" fill="#7a4a2a"/><path d="M32 9l12 15h-5l9 12h-5l9 14H12l9-14h-5l9-12h-5z" fill="#2f8a57" stroke="#226b43" stroke-width="2" stroke-linejoin="round"/><path d="M32 3l2 4.2 4.6.6-3.3 3.2.8 4.5L32 13.4l-4.1 2.1.8-4.5-3.3-3.2 4.6-.6z" fill="#f2c66d"/><circle cx="27" cy="28" r="2.4" fill="#e8475f"/><circle cx="37" cy="33" r="2.4" fill="#f2c66d"/><circle cx="24" cy="42" r="2.4" fill="#f2c66d"/><circle cx="40" cy="45" r="2.4" fill="#e8475f"/><circle cx="32" cy="39" r="2.2" fill="#9ad0ff"/></symbol>
+    <symbol id="m-gschaenkli" viewBox="0 0 64 64"><rect x="12" y="27" width="40" height="30" rx="3" fill="#c8283e"/><rect x="9" y="20" width="46" height="10" rx="3" fill="#e0455a"/><rect x="29" y="20" width="6" height="37" fill="#f2c66d"/><ellipse cx="25" cy="15" rx="7.5" ry="4.6" transform="rotate(-25 25 15)" fill="none" stroke="#f2c66d" stroke-width="3.2"/><ellipse cx="39" cy="15" rx="7.5" ry="4.6" transform="rotate(25 39 15)" fill="none" stroke="#f2c66d" stroke-width="3.2"/><circle cx="32" cy="19" r="3" fill="#f2c66d"/><circle cx="20" cy="40" r="1.6" fill="#fff" opacity=".7"/><circle cx="44" cy="48" r="1.6" fill="#fff" opacity=".7"/></symbol>
+    <symbol id="m-schneemaa" viewBox="0 0 64 64"><circle cx="32" cy="45" r="14" fill="#fff" stroke="#c9d6ea" stroke-width="2"/><circle cx="32" cy="24" r="10" fill="#fff" stroke="#c9d6ea" stroke-width="2"/><rect x="25" y="5" width="14" height="9" rx="1" fill="#2a2230"/><rect x="21" y="13" width="22" height="3.2" rx="1.6" fill="#2a2230"/><rect x="25" y="11" width="14" height="2.2" fill="#c8283e"/><circle cx="28.5" cy="22" r="1.6" fill="#2a2230"/><circle cx="35.5" cy="22" r="1.6" fill="#2a2230"/><path d="M32 25l8 2.2-8 2.2z" fill="#f08a2c"/><path d="M22 32.5q10 5 20 0v4q-10 5-20 0z" fill="#c8283e"/><rect x="35" y="35" width="5" height="10" rx="1.5" fill="#c8283e" transform="rotate(12 37 40)"/><circle cx="32" cy="44" r="1.8" fill="#2a2230"/><circle cx="32" cy="51" r="1.8" fill="#2a2230"/></symbol>
+    <symbol id="m-cherze" viewBox="0 0 64 64"><rect x="24" y="27" width="16" height="29" rx="3" fill="#e8475f"/><rect x="27" y="29" width="3" height="24" rx="1.5" fill="#fff" opacity=".35"/><path d="M32 21v6" stroke="#2a2230" stroke-width="1.6"/><path d="M32 6c5.5 6.5 6.5 10.5 3.8 14.2a4.6 4.6 0 0 1-7.6 0C25.5 16.5 26.5 12.5 32 6z" fill="#f2c66d"/><path d="M32 12.5c2 3 2.4 5 1.1 6.7a1.4 1.4 0 0 1-2.2 0c-1.3-1.7-.9-3.7 1.1-6.7z" fill="#fff6d6"/><ellipse cx="20" cy="57" rx="7" ry="3.4" transform="rotate(-20 20 57)" fill="#2f8a57"/><ellipse cx="44" cy="57" rx="7" ry="3.4" transform="rotate(20 44 57)" fill="#2f8a57"/><circle cx="29" cy="57" r="2.3" fill="#c8283e"/><circle cx="35" cy="57.5" r="2.3" fill="#c8283e"/></symbol>
+    <symbol id="m-glogge" viewBox="0 0 64 64"><path d="M32 12c-9.5 0-14.5 7-14.5 16v9L12 46h40l-5.5-9v-9c0-9-5-16-14.5-16z" fill="#f2c66d" stroke="#d39f35" stroke-width="2" stroke-linejoin="round"/><circle cx="32" cy="50" r="4.5" fill="#d39f35"/><path d="M24 22q2-5 7-6" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" opacity=".75"/><path d="M32 12l-9-6v10zM32 12l9-6v10z" fill="#c8283e"/><circle cx="32" cy="11.5" r="2.8" fill="#a51f33"/></symbol>
+    <symbol id="i-link" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5" stroke="currentColor" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M6.5 3h11A2.5 2.5 0 0 1 20 5.5v8a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4V16A2.5 2.5 0 0 1 4 13.5v-8A2.5 2.5 0 0 1 6.5 3z" fill="currentColor"/></symbol>
+  </defs>
+</svg>
+
+<canvas id="schnee" aria-hidden="true"></canvas>
+
+<header>
+  <p class="fuer">Für <span data-fuer></span> <svg aria-hidden="true"><use href="#i-herz"/></svg></p>
+  <h1>Adväntskaländer <span data-jahr></span></h1>
+  <p class="unterzeile">Jede Tag es chliises Türli bis Wienachte.</p>
+</header>
+
+<main>
+  <section class="weg" aria-label="Wie wiit bis Wienachte">
+    <div class="spur">
+      <div class="spur-boden"></div>
+      <div class="baum" aria-hidden="true">
+        <svg viewBox="0 0 64 84">
+          <rect x="28" y="66" width="8" height="10" fill="#7a4a2a"/>
+          <polygon points="32,14 52,40 12,40" fill="#1f6b4a"/>
+          <polygon points="32,26 56,56 8,56" fill="#1f6b4a"/>
+          <polygon points="32,40 60,70 4,70" fill="#24794f"/>
+          <path d="M18 50 Q32 56 46 48" stroke="#f2c66d" stroke-width="1.6" fill="none"/>
+          <path d="M14 64 Q32 70 52 61" stroke="#f2c66d" stroke-width="1.6" fill="none"/>
+          <circle cx="24" cy="46" r="2.6" fill="#c8283e"/>
+          <circle cx="40" cy="52" r="2.6" fill="#f2c66d"/>
+          <circle cx="20" cy="62" r="2.6" fill="#f2c66d"/>
+          <circle cx="44" cy="65" r="2.6" fill="#c8283e"/>
+          <circle cx="32" cy="34" r="2.4" fill="#c45a72"/>
+          <path d="M32 3l2.6 5.6 6.1.6-4.6 4 1.4 6L32 16.2 26.5 19.2l1.4-6-4.6-4 6.1-.6z" fill="#f2c66d"/>
+          <rect x="40" y="70" width="14" height="11" rx="1.5" fill="#c45a72"/>
+          <rect x="46" y="70" width="2.5" height="11" fill="#f2c66d"/>
+          <rect x="10" y="72" width="12" height="9" rx="1.5" fill="#2c4a7c"/>
+          <rect x="15" y="72" width="2.2" height="9" fill="#f5f8ff"/>
+        </svg>
+      </div>
+      <div class="schildi" aria-hidden="true"><svg><use href="#schildi"/></svg></div>
+    </div>
+    <p class="weg-text" id="wegText"></p>
+  </section>
+
+  <div class="kalender-wrap">
+    <div class="kalender" id="kalender"></div>
+  </div>
+</main>
+
+<footer>Mit Liebi, <span data-von></span> <svg aria-hidden="true"><use href="#i-herz"/></svg></footer>
+
+<section class="termin-seite" id="terminSeite" hidden>
+  <div class="termin-karte">
+    <p class="karte-tag">Kalendereintrag</p>
+    <h2 class="karte-titel" id="tsTitel"></h2>
+    <p class="ts-wann" id="tsWann"></p>
+    <p class="ts-text" id="tsText"></p>
+    <div class="ts-knoepfe" id="tsKnoepfe">
+      <a class="knopf" id="tsIcs" href="#">Im Kaländer sichere</a>
+      <a class="knopf zweit" id="tsGoogle" href="#" target="_blank" rel="noopener">Im Google Kaländer</a>
+    </div>
+    <p class="ts-hilfe" id="tsHilfe">Uf em iPhone oder Mac gaht de Kaländer uf, dänn uf «Hinzufügen» tippe. Mit Android am beschte «Im Google Kaländer».</p>
+    <a class="ts-zrugg" id="tsZrugg" href="./">Zum Adväntskaländer</a>
+  </div>
+</section>
+
+<dialog id="fenster" aria-labelledby="fensterTitel">
+  <div class="karte">
+    <button class="schliessen" type="button" aria-label="Zuemache">×</button>
+    <p class="karte-tag" id="fensterTag"></p>
+    <h2 class="karte-titel" id="fensterTitel"></h2>
+    <div class="karte-inhalt" id="fensterInhalt"></div>
+  </div>
+</dialog>
+
+<div class="hinweis" id="hinweis" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  "use strict";
+  var E = EINSTELLUNGEN;
+  var REIHENFOLGE = [7,18,3,12,22,1,15,9,24,5,20,11,2,17,8,13,23,6,19,4,14,10,21,16];
+  var FARBEN = ["#b3263b", "#1f6b4a", "#c45a72", "#2c4a7c"];
+  var DEKO = ["i-stern", "i-herz", "i-flocke", "i-stern", "i-flocke", "i-herz", "i-stern"];
+  var SPEICHER = "adventskalender-" + E.jahr;
+  var reduziert = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  function ersetze(s) {
+    return String(s == null ? "" : s).replace(/\{fuer\}/g, E.fuer).replace(/\{von\}/g, E.von);
+  }
+  function el(tag, klasse, text) {
+    var n = document.createElement(tag);
+    if (klasse) n.className = klasse;
+    if (text != null) n.textContent = ersetze(text);
+    return n;
+  }
+  function icon(id, klasse) {
+    var ns = "http://www.w3.org/2000/svg";
+    var s = document.createElementNS(ns, "svg");
+    if (klasse) s.setAttribute("class", klasse);
+    s.setAttribute("aria-hidden", "true");
+    var u = document.createElementNS(ns, "use");
+    u.setAttribute("href", "#" + id);
+    s.appendChild(u);
+    return s;
+  }
+
+  /* ---------- Welche Türchen sind frei? ---------- */
+  function berechneOffenBis() {
+    if (typeof window.VORSCHAU_TAG === "number") return window.VORSCHAU_TAG;
+    var t = typeof TUERCHEN_VERSCHLUESSELT === "undefined" ? parseInt(new URLSearchParams(location.search).get("test"), 10) : NaN;
+    if (!isNaN(t)) return Math.max(0, Math.min(24, t));
+    var jetzt = new Date();
+    var j = jetzt.getFullYear(), m = jetzt.getMonth(), d = jetzt.getDate();
+    if (j > E.jahr) return 24;
+    if (j < E.jahr || m < 11) return 0;
+    return Math.min(d, 24);
+  }
+  var offenBis = berechneOffenBis();
+
+  var geoeffnet = [];
+  try { geoeffnet = JSON.parse(localStorage.getItem(SPEICHER) || "[]") || []; } catch (e) { geoeffnet = []; }
+  function istGeoeffnet(tag) { return geoeffnet.indexOf(tag) !== -1; }
+  function merke(tag) {
+    if (!istGeoeffnet(tag)) geoeffnet.push(tag);
+    try { localStorage.setItem(SPEICHER, JSON.stringify(geoeffnet)); } catch (e) {}
+  }
+
+  /* ---------- Kopf ---------- */
+  document.querySelectorAll("[data-fuer]").forEach(function (n) { n.textContent = E.fuer; });
+  document.querySelectorAll("[data-von]").forEach(function (n) { n.textContent = E.von; });
+  document.querySelectorAll("[data-jahr]").forEach(function (n) { n.textContent = E.jahr; });
+  document.title = "Adväntskaländer für " + E.fuer;
+
+  /* ---------- Schildkröten-Weg ---------- */
+  var schildi = document.querySelector(".schildi");
+  var wegText = document.getElementById("wegText");
+  setTimeout(function () { schildi.style.setProperty("--p", offenBis / 24); }, 300);
+  if (offenBis === 0) {
+    wegText.innerHTML = "Am <strong>1. Dezämber</strong> gahts los.";
+  } else if (offenBis < 24) {
+    var rest = 24 - offenBis;
+    wegText.innerHTML = "No <strong>" + rest + " " + (rest === 1 ? "Tag" : "Täg") + "</strong> bis Heiligabig.";
+  } else {
+    wegText.innerHTML = "<strong>Heiligabig!</strong> D Schildchrott isch aachoo.";
+  }
+
+  /* ---------- Türchen bauen ---------- */
+  var daten = {};
+  if (typeof TUERCHEN !== "undefined") TUERCHEN.forEach(function (t) { daten[t.tag] = t; });
+  var kalender = document.getElementById("kalender");
+
+  REIHENFOLGE.forEach(function (tag, i) {
+    var b = document.createElement("button");
+    b.type = "button";
+    b.className = "tuer";
+    b.setAttribute("data-tag", tag);
+    if (tag === 24) b.classList.add("gross");
+    if (tag === 6) b.classList.add("breit");
+    b.style.setProperty("--farbe", FARBEN[i % FARBEN.length]);
+
+    var innen = el("span", "innen");
+    if (tag === 24) {
+      var s = icon("schildi"); s.setAttribute("viewBox", "0 0 136 84"); innen.appendChild(s);
+    } else {
+      innen.appendChild(icon("i-herz"));
+    }
+    var klappe = el("span", "klappe");
+    var vorne = el("span", "vorne");
+    vorne.appendChild(el("span", "nummer", String(tag)));
+    vorne.appendChild(icon(DEKO[i % DEKO.length], "deko"));
+    vorne.appendChild(el("span", "knauf"));
+    klappe.appendChild(vorne);
+    klappe.appendChild(el("span", "hinten"));
+    b.appendChild(innen);
+    b.appendChild(klappe);
+
+    function label() {
+      var zustand = tag > offenBis ? "no zue" : (istGeoeffnet(tag) ? "offe" : "parat zum Ufmache");
+      b.setAttribute("aria-label", "Türli " + tag + ", " + zustand);
+    }
+    if (tag > offenBis) b.classList.add("zu");
+    else if (istGeoeffnet(tag)) b.classList.add("offen");
+    if (tag === offenBis && !istGeoeffnet(tag)) b.classList.add("heute");
+    label();
+
+    b.addEventListener("click", function () {
+      if (tag > offenBis) {
+        b.classList.remove("wackeln"); void b.offsetWidth; b.classList.add("wackeln");
+        var txt = "Nöd so schnäll, chliini Schildchrott! Türli " + tag + " gaht ersch am " + tag + ". Dezämber uf.";
+        if (offenBis > 0) {
+          var n = tag - offenBis;
+          txt += " No " + n + " " + (n === 1 ? "Tag." : "Täg.");
+        }
+        zeigeHinweis(txt);
+        return;
+      }
+      var erstesMal = !istGeoeffnet(tag);
+      merke(tag);
+      b.classList.add("offen");
+      b.classList.remove("heute");
+      label();
+      if (erstesMal) {
+        herzen(b, tag === 24 ? 30 : 14);
+        setTimeout(function () { oeffneFenster(tag); }, reduziert ? 0 : 700);
+      } else {
+        oeffneFenster(tag);
+      }
+    });
+    kalender.appendChild(b);
+  });
+
+  /* ---------- Hinweis ---------- */
+  var hinweis = document.getElementById("hinweis");
+  var hinweisTimer;
+  function zeigeHinweis(text) {
+    hinweis.textContent = text;
+    hinweis.classList.add("zeigen");
+    clearTimeout(hinweisTimer);
+    hinweisTimer = setTimeout(function () { hinweis.classList.remove("zeigen"); }, 3200);
+  }
+
+  /* ---------- Herzen ---------- */
+  function herzen(b, anzahl) {
+    if (reduziert) return;
+    var r = b.getBoundingClientRect();
+    var cx = r.left + r.width / 2, cy = r.top + r.height / 2;
+    for (var i = 0; i < anzahl; i++) {
+      var h = el("span", "herzchen");
+      h.textContent = "♥";
+      var w = Math.random() * Math.PI * 2, dist = 50 + Math.random() * 90;
+      h.style.left = cx + "px";
+      h.style.top = cy + "px";
+      h.style.setProperty("--dx", Math.cos(w) * dist + "px");
+      h.style.setProperty("--dy", Math.sin(w) * dist - 40 + "px");
+      h.style.setProperty("--r", (Math.random() * 60 - 30) + "deg");
+      h.style.fontSize = (12 + Math.random() * 14) + "px";
+      h.style.color = ["#c45a72", "#f2c66d", "#e8475f", "#ffffff"][i % 4];
+      h.style.animationDelay = (Math.random() * 0.15) + "s";
+      document.body.appendChild(h);
+      setTimeout((function (n) { return function () { n.remove(); }; })(h), 1600);
+    }
+  }
+
+  /* ---------- Aufräumen beim Schliessen ---------- */
+  var aufraeumen = null;
+  function raeumeAuf() { if (aufraeumen) { var f = aufraeumen; aufraeumen = null; f(); } }
+
+  var schildiBild = new Image();
+  (function () {
+    var sym = document.getElementById("schildi");
+    if (sym) schildiBild.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 136 84">' + sym.innerHTML + "</svg>");
+  })();
+
+  /* ---------- Sprachnachricht ---------- */
+  function tonFehlt() { return el("div", "ton-fehlt", "Da chunnt no e Sprachnachricht ane."); }
+  function tonSpieler(quelle, tag) {
+    var audio = new Audio();
+    audio.preload = "metadata";
+    audio.src = quelle;
+    var box = el("div", "ton");
+    var knopf = el("button", "ton-knopf");
+    knopf.type = "button";
+    knopf.setAttribute("aria-label", "Abspiele");
+    knopf.appendChild(icon("i-play"));
+    var welle = el("div", "ton-welle");
+    var balken = [], seed = tag * 7919 + 13;
+    for (var i = 0; i < 32; i++) {
+      seed = (seed * 9301 + 49297) % 233280;
+      var b = document.createElement("i");
+      b.style.height = Math.round(28 + (seed / 233280) * 72) + "%";
+      welle.appendChild(b); balken.push(b);
+    }
+    var zeit = el("span", "ton-zeit", "0:00");
+    function fmt(s) { s = Math.max(0, Math.floor(s || 0)); return Math.floor(s / 60) + ":" + ("0" + (s % 60)).slice(-2); }
+    function zeige() {
+      var dauer = isFinite(audio.duration) ? audio.duration : 0;
+      var n = dauer ? Math.round(audio.currentTime / dauer * balken.length) : 0;
+      for (var i = 0; i < balken.length; i++) balken[i].className = i < n ? "gespielt" : "";
+      zeit.textContent = fmt(audio.currentTime === 0 && audio.paused && dauer ? dauer : audio.currentTime);
+    }
+    function knopfBild(spielt) {
+      knopf.replaceChild(icon(spielt ? "i-pause" : "i-play"), knopf.firstChild);
+      knopf.setAttribute("aria-label", spielt ? "Pause" : "Abspiele");
+    }
+    knopf.addEventListener("click", function () {
+      if (audio.paused) { var p = audio.play(); if (p && p.catch) p.catch(function () {}); }
+      else audio.pause();
+    });
+    welle.addEventListener("click", function (e) {
+      if (!isFinite(audio.duration) || !audio.duration) return;
+      var r = welle.getBoundingClientRect();
+      audio.currentTime = Math.max(0, Math.min(1, (e.clientX - r.left) / r.width)) * audio.duration;
+      zeige();
+    });
+    audio.addEventListener("play", function () { knopfBild(true); });
+    audio.addEventListener("pause", function () { knopfBild(false); });
+    audio.addEventListener("ended", function () { audio.currentTime = 0; knopfBild(false); zeige(); });
+    audio.addEventListener("timeupdate", zeige);
+    audio.addEventListener("loadedmetadata", zeige);
+    audio.addEventListener("error", function () { if (box.parentNode) box.parentNode.replaceChild(tonFehlt(), box); });
+    box.appendChild(knopf); box.appendChild(welle); box.appendChild(zeit);
+    aufraeumen = function () { audio.pause(); };
+    return box;
+  }
+
+  /* ---------- Vollbild ---------- */
+  function vollbildSteuerung(box, beiAenderung) {
+    var zu = el("button", "vollbild-zu", "×");
+    zu.type = "button"; zu.setAttribute("aria-label", "Vollbild beände");
+    box.appendChild(zu);
+    function aktiv() { return document.fullscreenElement || document.webkitFullscreenElement || null; }
+    function aenderung() { if (beiAenderung) setTimeout(beiAenderung, 80); }
+    function ersatz() { box.classList.add("vollbild-ersatz"); aenderung(); }
+    function an() {
+      if (box.classList.contains("vollbild")) return;
+      box.classList.add("vollbild");
+      var req = box.requestFullscreen || box.webkitRequestFullscreen;
+      if (!req) { ersatz(); return; }
+      try {
+        var p = req.call(box);
+        if (p && typeof p.then === "function") p.then(aenderung, ersatz); else aenderung();
+      } catch (e) { ersatz(); }
+    }
+    function aus() {
+      if (!box.classList.contains("vollbild")) return;
+      if (aktiv() === box) {
+        var ex = document.exitFullscreen || document.webkitExitFullscreen;
+        try { var p = ex && ex.call(document); if (p && p.catch) p.catch(function () {}); } catch (e) {}
+      }
+      box.classList.remove("vollbild", "vollbild-ersatz");
+      aenderung();
+    }
+    function wechsel() {
+      if (box.classList.contains("vollbild") && !box.classList.contains("vollbild-ersatz") && aktiv() !== box) {
+        box.classList.remove("vollbild"); aenderung();
+      }
+    }
+    document.addEventListener("fullscreenchange", wechsel);
+    document.addEventListener("webkitfullscreenchange", wechsel);
+    zu.addEventListener("click", aus);
+    return {
+      an: an, aus: aus,
+      weg: function () {
+        document.removeEventListener("fullscreenchange", wechsel);
+        document.removeEventListener("webkitfullscreenchange", wechsel);
+      }
+    };
+  }
+
+  /* ---------- Spiel: Herzli sammle ---------- */
+  function herzForm(ctx, x, y, gr, farbe) {
+    ctx.save(); ctx.translate(x, y); ctx.scale(gr / 16, gr / 16);
+    ctx.beginPath();
+    ctx.moveTo(0, 6);
+    ctx.bezierCurveTo(-8, 0, -8, -8, -4, -8);
+    ctx.bezierCurveTo(-1.5, -8, 0, -6, 0, -4.5);
+    ctx.bezierCurveTo(0, -6, 1.5, -8, 4, -8);
+    ctx.bezierCurveTo(8, -8, 8, 0, 0, 6);
+    ctx.closePath(); ctx.fillStyle = farbe; ctx.fill();
+    ctx.restore();
+  }
+  function spiel(ziel, text) {
+    var box = el("div", "spiel");
+    var canvas = document.createElement("canvas");
+    canvas.setAttribute("aria-label", "Spiil: Sammle " + ziel + " Herzli");
+    var ctx = canvas.getContext("2d");
+    var anzeige = el("div", "spiel-stand", "♥ 0 / " + ziel);
+    var overlay = el("div", "spiel-overlay");
+    box.appendChild(canvas); box.appendChild(anzeige); box.appendChild(overlay);
+    var vb = vollbildSteuerung(box, function () { groesse(); if (!laeuft) zeichne(); });
+
+    var W = 300, H = 300, raf = 0, letzt = 0, spawn = 0, punkte = 0, laeuft = false;
+    var s = { x: null, w: 80, h: 50, y: 0, blick: 1 };
+    var zielX = 0, links = false, rechts = false, herzli = [], plopps = [], flocken = [];
+
+    function groesse() {
+      var voll = box.classList.contains("vollbild");
+      W = box.clientWidth || 300;
+      H = voll ? Math.max(260, box.clientHeight || window.innerHeight) : Math.round(Math.max(260, Math.min(380, W * 0.85)));
+      var dpr = Math.min(2, window.devicePixelRatio || 1);
+      canvas.width = Math.round(W * dpr); canvas.height = Math.round(H * dpr);
+      canvas.style.height = H + "px";
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      s.w = Math.max(72, Math.min(voll ? 150 : 112, W * 0.26)); s.h = s.w * 84 / 136; s.y = H - s.h - 12;
+      if (s.x === null) s.x = (W - s.w) / 2;
+      s.x = Math.max(0, Math.min(W - s.w, s.x)); zielX = s.x;
+      flocken = [];
+      for (var i = 0; i < 28; i++) flocken.push({ x: Math.random() * W, y: Math.random() * (H - 20), r: Math.random() * 1.6 + 0.5 });
+    }
+    function zeichne() {
+      var g = ctx.createLinearGradient(0, 0, 0, H);
+      g.addColorStop(0, "#0c1630"); g.addColorStop(1, "#22355f");
+      ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
+      ctx.fillStyle = "rgba(255,255,255,.55)";
+      for (var i = 0; i < flocken.length; i++) { ctx.beginPath(); ctx.arc(flocken[i].x, flocken[i].y, flocken[i].r, 0, Math.PI * 2); ctx.fill(); }
+      ctx.fillStyle = "#eef3fb"; ctx.fillRect(0, H - 16, W, 16);
+      for (var j = 0; j < herzli.length; j++) herzForm(ctx, herzli[j].x, herzli[j].y, herzli[j].r * 2, herzli[j].gold ? "#f2c66d" : "#e8475f");
+      if (schildiBild.complete && schildiBild.naturalWidth) {
+        if (s.blick < 0) { ctx.save(); ctx.translate(s.x + s.w, s.y); ctx.scale(-1, 1); ctx.drawImage(schildiBild, 0, 0, s.w, s.h); ctx.restore(); }
+        else ctx.drawImage(schildiBild, s.x, s.y, s.w, s.h);
+      }
+      ctx.font = "700 16px Nunito, sans-serif"; ctx.textAlign = "center";
+      for (var k = 0; k < plopps.length; k++) {
+        ctx.globalAlpha = 1 - plopps[k].t; ctx.fillStyle = plopps[k].gold ? "#f2c66d" : "#ffffff";
+        ctx.fillText(plopps[k].text, plopps[k].x, plopps[k].y - plopps[k].t * 30);
+      }
+      ctx.globalAlpha = 1;
+    }
+    function schritt(t) {
+      if (!laeuft) return;
+      var dt = letzt ? Math.min(50, t - letzt) : 16; letzt = t;
+      spawn -= dt;
+      if (spawn <= 0) {
+        herzli.push({ x: 16 + Math.random() * (W - 32), y: -14, r: 9 + Math.random() * 4,
+                      v: (0.09 + Math.random() * 0.05 + punkte * 0.003) * H / 320, gold: Math.random() < 0.12 });
+        spawn = 600 + Math.random() * 450;
+      }
+      if (links) zielX -= dt * 0.5;
+      if (rechts) zielX += dt * 0.5;
+      zielX = Math.max(0, Math.min(W - s.w, zielX));
+      var dx = (zielX - s.x) * Math.min(1, dt * 0.014);
+      if (Math.abs(dx) > 0.3) s.blick = dx < 0 ? -1 : 1;
+      s.x += dx;
+      for (var i = herzli.length - 1; i >= 0; i--) {
+        var h = herzli[i];
+        h.y += h.v * dt;
+        if (h.y > s.y + s.h * 0.1 && h.y < s.y + s.h * 0.85 && h.x > s.x + 4 && h.x < s.x + s.w - 4) {
+          punkte += h.gold ? 2 : 1;
+          plopps.push({ x: h.x, y: h.y, t: 0, text: h.gold ? "+2" : "+1", gold: h.gold });
+          herzli.splice(i, 1);
+        } else if (h.y > H + 20) herzli.splice(i, 1);
+      }
+      for (var k = plopps.length - 1; k >= 0; k--) { plopps[k].t += dt / 700; if (plopps[k].t >= 1) plopps.splice(k, 1); }
+      anzeige.textContent = "♥ " + Math.min(punkte, ziel) + " / " + ziel;
+      zeichne();
+      if (punkte >= ziel) { gewonnen(); return; }
+      raf = requestAnimationFrame(schritt);
+    }
+    function startBild() {
+      overlay.className = "spiel-overlay"; overlay.hidden = false;
+      while (overlay.firstChild) overlay.removeChild(overlay.firstChild);
+      overlay.appendChild(el("p", "gross", "Hilf de Schildchrott, " + ziel + " Herzli z sammle!"));
+      overlay.appendChild(el("p", "klein", "Zieh mit em Finger, beweg d Muus oder bruuch d Pfiiltaschte. Goldigi Herzli zelled doppelt."));
+      var los = el("button", "knopf", "Los gahts");
+      los.type = "button"; los.addEventListener("click", starte);
+      overlay.appendChild(los);
+    }
+    function starte() {
+      vb.an();
+      overlay.hidden = true;
+      punkte = 0; herzli = []; plopps = []; letzt = 0; spawn = 250; laeuft = true;
+      anzeige.textContent = "♥ 0 / " + ziel;
+      cancelAnimationFrame(raf); raf = requestAnimationFrame(schritt);
+    }
+    function gewonnen() {
+      laeuft = false;
+      while (overlay.firstChild) overlay.removeChild(overlay.firstChild);
+      overlay.className = "spiel-overlay spiel-gewonne"; overlay.hidden = false;
+      overlay.appendChild(el("p", "gschafft", "Gschafft!"));
+      var b = el("div", "botschaft");
+      absaetze(b, text);
+      if (!b.firstChild) b.appendChild(el("p", null, "Super gmacht!"));
+      overlay.appendChild(b);
+      var nomal = el("button", "knopf", "Nomal spiele");
+      nomal.type = "button"; nomal.addEventListener("click", starte);
+      overlay.appendChild(nomal);
+      overlay.scrollTop = 0;
+    }
+    function zu(e) { var r = canvas.getBoundingClientRect(); zielX = e.clientX - r.left - s.w / 2; }
+    canvas.addEventListener("pointerdown", function (e) { zu(e); if (canvas.setPointerCapture) { try { canvas.setPointerCapture(e.pointerId); } catch (x) {} } });
+    canvas.addEventListener("pointermove", function (e) { if (e.pointerType === "mouse" || e.buttons) zu(e); });
+    function taste(e, an) {
+      if (e.key === "ArrowLeft") { links = an; if (laeuft) e.preventDefault(); }
+      if (e.key === "ArrowRight") { rechts = an; if (laeuft) e.preventDefault(); }
+    }
+    var tasteAb = function (e) { taste(e, true); }, tasteAuf = function (e) { taste(e, false); };
+    document.addEventListener("keydown", tasteAb);
+    document.addEventListener("keyup", tasteAuf);
+    var ro = window.ResizeObserver ? new ResizeObserver(function () { groesse(); if (!laeuft) zeichne(); }) : null;
+    if (ro) ro.observe(box); else setTimeout(function () { groesse(); zeichne(); }, 50);
+    schildiBild.addEventListener("load", function () { if (!laeuft) zeichne(); });
+    startBild();
+    aufraeumen = function () {
+      laeuft = false; cancelAnimationFrame(raf);
+      document.removeEventListener("keydown", tasteAb);
+      document.removeEventListener("keyup", tasteAuf);
+      if (ro) ro.disconnect();
+      vb.aus(); vb.weg();
+    };
+    return box;
+  }
+
+  /* ---------- Memory ---------- */
+  var MEMORY_BILDER = [["schildi", "Schildchrott"], ["m-grittibaenz", "Grittibänz"], ["m-stern", "Stärn"], ["m-baum", "Chrischtbaum"],
+                       ["m-gschaenkli", "Gschänkli"], ["m-schneemaa", "Schneemaa"], ["m-cherze", "Cherze"], ["m-glogge", "Glogge"]];
+  function memory(paare, text) {
+    paare = Math.max(4, Math.min(MEMORY_BILDER.length, paare));
+    var box = el("div", "memory");
+    var kopf = el("div", "memory-kopf");
+    kopf.appendChild(el("span", null, "Find alli " + paare + " Päärli!"));
+    var zuegEl = el("span", null, "0 Züg");
+    kopf.appendChild(zuegEl);
+    var feld = el("div", "memory-feld");
+    var ende = el("div", "memory-ende"); ende.hidden = true;
+    box.appendChild(kopf); box.appendChild(feld); box.appendChild(ende);
+    box.style.setProperty("--zeilen", String(paare / 2));
+    var vb = vollbildSteuerung(box, null);
+    var start = el("div", "spiel-overlay");
+    start.appendChild(el("p", "gross", "Find alli " + paare + " Päärli!"));
+    start.appendChild(el("p", "klein", "Tipp zwei Charte aa. Wänn s gliichi Bild isch, bliibed si offe."));
+    var los = el("button", "knopf", "Los gahts"); los.type = "button";
+    los.addEventListener("click", function () { vb.an(); start.hidden = true; });
+    start.appendChild(los);
+    box.appendChild(start);
+    var offen = [], gesperrt = false, zuege = 0, gefunden = 0, timer = 0;
+
+    function bild(n) {
+      var s = icon(MEMORY_BILDER[n][0]);
+      if (MEMORY_BILDER[n][0] === "schildi") s.setAttribute("viewBox", "0 0 136 84");
+      return s;
+    }
+    function karte(n) {
+      var b = el("button", "mkarte");
+      b.type = "button";
+      b.setAttribute("aria-label", "Charte, zue");
+      var inn = el("span", "mkarte-in");
+      var r = el("span", "mkarte-rueck"); r.appendChild(icon("i-stern"));
+      var vo = el("span", "mkarte-vorn"); vo.appendChild(bild(n));
+      inn.appendChild(r); inn.appendChild(vo); b.appendChild(inn);
+      b.addEventListener("click", function () {
+        if (gesperrt || b.classList.contains("offen")) return;
+        b.classList.add("offen");
+        b.setAttribute("aria-label", MEMORY_BILDER[n][1]);
+        offen.push({ b: b, n: n });
+        if (offen.length < 2) return;
+        zuege++;
+        zuegEl.textContent = zuege + (zuege === 1 ? " Zug" : " Züg");
+        var a = offen[0], c = offen[1];
+        offen = [];
+        if (a.n === c.n) {
+          a.b.classList.add("gfunde"); c.b.classList.add("gfunde");
+          a.b.setAttribute("aria-label", MEMORY_BILDER[n][1] + ", gfunde");
+          c.b.setAttribute("aria-label", MEMORY_BILDER[n][1] + ", gfunde");
+          gefunden++;
+          if (gefunden === paare) timer = setTimeout(fertig, 550);
+        } else {
+          gesperrt = true;
+          timer = setTimeout(function () {
+            a.b.classList.remove("offen"); c.b.classList.remove("offen");
+            a.b.setAttribute("aria-label", "Charte, zue"); c.b.setAttribute("aria-label", "Charte, zue");
+            gesperrt = false;
+          }, 950);
+        }
+      });
+      return b;
+    }
+    function mischen() {
+      clearTimeout(timer);
+      offen = []; gesperrt = false; zuege = 0; gefunden = 0;
+      zuegEl.textContent = "0 Züg";
+      ende.hidden = true;
+      while (feld.firstChild) feld.removeChild(feld.firstChild);
+      var karten = [];
+      for (var i = 0; i < paare; i++) karten.push(i, i);
+      for (var j = karten.length - 1; j > 0; j--) {
+        var k = Math.floor(Math.random() * (j + 1)), t = karten[j];
+        karten[j] = karten[k]; karten[k] = t;
+      }
+      karten.forEach(function (n) { feld.appendChild(karte(n)); });
+    }
+    function fertig() {
+      while (ende.firstChild) ende.removeChild(ende.firstChild);
+      ende.appendChild(el("p", "gschafft", "Gschafft!"));
+      ende.appendChild(el("p", "klein", "Alli Päärli in " + zuege + " Züg gfunde."));
+      var bt = el("div", "botschaft-text");
+      absaetze(bt, text);
+      if (bt.firstChild) ende.appendChild(bt);
+      var nomal = el("button", "knopf", "Nomal spiele");
+      nomal.type = "button";
+      nomal.addEventListener("click", mischen);
+      ende.appendChild(nomal);
+      ende.hidden = false;
+      if (ende.scrollIntoView) ende.scrollIntoView({ behavior: reduziert ? "auto" : "smooth", block: "nearest" });
+    }
+    mischen();
+    aufraeumen = function () { clearTimeout(timer); vb.aus(); vb.weg(); };
+    return box;
+  }
+
+  /* ---------- Fenster ---------- */
+  var fenster = document.getElementById("fenster");
+  var fTag = document.getElementById("fensterTag");
+  var fTitel = document.getElementById("fensterTitel");
+  var fInhalt = document.getElementById("fensterInhalt");
+
+  var URL_MUSTER = /https?:\/\/[^\s<>"«»]+/g;
+  function linkKarte(url) {
+    var a = el("a", "link-karte");
+    a.href = url; a.target = "_blank"; a.rel = "noopener";
+    var host = url, titel = "";
+    try {
+      var u = new URL(url);
+      host = u.hostname.replace(/^www\./, "");
+      var teil = u.pathname.split("/").filter(Boolean).pop() || "";
+      teil = decodeURIComponent(teil).replace(/\.[a-z0-9]{2,5}$/i, "").replace(/[-_+]+/g, " ").trim();
+      if (/[a-zA-ZäöüÄÖÜ]{3,}/.test(teil)) titel = teil.replace(/(^|\s)(\S)/g, function (m, l, b) { return l + b.toUpperCase(); });
+    } catch (e) {}
+    var ic = el("span", "link-icon"); ic.appendChild(icon("i-link"));
+    var txt = el("span", "link-text");
+    txt.appendChild(el("strong", null, titel || "Link öffne"));
+    txt.appendChild(el("span", null, host));
+    a.appendChild(ic); a.appendChild(txt); a.appendChild(el("span", "link-pfeil", "›"));
+    return a;
+  }
+  function absaetze(ziel, text) {
+    if (!text) return;
+    ersetze(text).split(/\n+/).forEach(function (teil) {
+      teil = teil.trim();
+      if (!teil) return;
+      if (!teil.match(URL_MUSTER)) { ziel.appendChild(el("p", null, teil)); return; }
+      var p = el("p"), hatText = false, links = [], letzte = 0;
+      teil.replace(URL_MUSTER, function (m, pos) {
+        var vor = teil.slice(letzte, pos);
+        if (vor.trim()) { p.appendChild(document.createTextNode(vor.trim() + " ")); hatText = true; }
+        links.push(m.replace(/[.,;:!?)]+$/, ""));
+        letzte = pos + m.length;
+        return m;
+      });
+      var nach = teil.slice(letzte);
+      if (nach.trim()) { p.appendChild(document.createTextNode(nach.trim())); hatText = true; }
+      if (hatText) ziel.appendChild(p);
+      links.forEach(function (u) { ziel.appendChild(linkKarte(u)); });
+    });
+  }
+  function liste(ziel, eintraege) {
+    if (!eintraege || !eintraege.length) return;
+    var ul = el("ul");
+    eintraege.forEach(function (e) {
+      var li = el("li", null, e);
+      li.insertBefore(icon("i-herz"), li.firstChild);
+      ul.appendChild(li);
+    });
+    ziel.appendChild(ul);
+  }
+
+  function oeffneFenster(tag) {
+    raeumeAuf();
+    if (gesperrt) {
+      if (autoVersuch) { autoVersuch.then(function () { oeffneFenster(tag); }); return; }
+      zeigeCodeFormular(tag);
+      return;
+    }
+    var d = daten[tag] || { typ: "text", titel: "Überraschig", text: "Für das Türli fehlt no öppis." };
+    fTag.textContent = "Türli " + tag + " · " + tag + ". Dezämber";
+    fTitel.textContent = ersetze(d.titel);
+    while (fInhalt.firstChild) fInhalt.removeChild(fInhalt.firstChild);
+
+    if (tag === 24) {
+      var sg = icon("schildi", "schildi-gross"); sg.setAttribute("viewBox", "0 0 136 84");
+      fInhalt.appendChild(sg);
+    }
+
+    switch (d.typ) {
+      case "foto": {
+        var fig = el("figure");
+        var img = document.createElement("img");
+        img.alt = ersetze(d.titel);
+        var fehlt = function () {
+          var leer = el("div", "foto-fehlt");
+          var t = icon("schildi"); t.setAttribute("viewBox", "0 0 136 84");
+          leer.appendChild(t);
+          leer.appendChild(el("span", null, "Da chunnt no es Foti ane."));
+          if (img.parentNode) fig.replaceChild(leer, img); else fig.appendChild(leer);
+        };
+        img.onerror = fehlt;
+        if (d.bild) { img.src = d.bild; fig.appendChild(img); } else { fehlt(); }
+        fInhalt.appendChild(fig);
+        absaetze(fInhalt, d.text);
+        liste(fInhalt, d.liste);
+        break;
+      }
+      case "song": {
+        absaetze(fInhalt, d.text);
+        var song = el(d.link ? "a" : "div", "song");
+        if (d.link) {
+          song.className = "song song-link"; song.href = d.link; song.target = "_blank"; song.rel = "noopener";
+          song.setAttribute("aria-label", "Lose: " + ersetze(d.song) + (d.kuenstler ? ", " + ersetze(d.kuenstler) : ""));
+        }
+        var ic = el("span", "song-icon"); ic.appendChild(icon("i-note"));
+        var info = el("div");
+        info.appendChild(el("strong", null, d.song));
+        if (d.kuenstler) info.appendChild(el("span", null, d.kuenstler));
+        song.appendChild(ic); song.appendChild(info);
+        if (d.link) { var spiel_ = el("span", "song-play"); spiel_.appendChild(icon("i-play")); song.appendChild(spiel_); }
+        fInhalt.appendChild(song);
+        if (d.link) {
+          var mitte = el("div", "knopf-mitte");
+          var a = el("a", "knopf", "Jetzt lose");
+          a.href = d.link; a.target = "_blank"; a.rel = "noopener";
+          mitte.appendChild(a);
+          fInhalt.appendChild(mitte);
+        }
+        break;
+      }
+      case "gutschein": {
+        var g = el("div", "gutschein");
+        g.appendChild(el("span", "gutschein-label", "Gutschii"));
+        absaetze(g, d.text);
+        g.appendChild(el("p", "klein", "Gültig, so lang du wotsch. Mit Liebi, " + E.von));
+        fInhalt.appendChild(g);
+        break;
+      }
+      case "sprachnachricht": {
+        fInhalt.appendChild(d.ton ? tonSpieler(d.ton, tag) : tonFehlt());
+        absaetze(fInhalt, d.text);
+        break;
+      }
+      case "spiel": {
+        var ziel = Math.max(3, Math.min(30, parseInt(d.anzahl, 10) || 10));
+        fInhalt.appendChild(spiel(ziel, d.text));
+        break;
+      }
+      case "memory": {
+        fInhalt.appendChild(memory(parseInt(d.paare, 10) || 8, d.text));
+        break;
+      }
+      case "raetsel": {
+        fInhalt.appendChild(el("p", "frage", d.frage));
+        var knopf = el("button", "knopf", "Uflösig zeige");
+        knopf.type = "button";
+        var antwort = el("p", "antwort", d.antwort);
+        antwort.hidden = true;
+        knopf.addEventListener("click", function () { antwort.hidden = false; knopf.remove(); });
+        fInhalt.appendChild(knopf);
+        fInhalt.appendChild(antwort);
+        break;
+      }
+      default: {
+        if (d.textZuerst) { absaetze(fInhalt, d.text); liste(fInhalt, d.liste); }
+        else { liste(fInhalt, d.liste); absaetze(fInhalt, d.text); }
+      }
+    }
+
+    if (d.whatsapp && d.whatsapp.text) fInhalt.appendChild(waBlock(d.whatsapp));
+    if (d.termin) fInhalt.appendChild(terminBlock(d, tag));
+
+    if (typeof fenster.showModal === "function") {
+      if (!fenster.open) fenster.showModal();
+    } else {
+      fenster.setAttribute("open", "");
+    }
+    fenster.querySelector(".karte").scrollTop = 0;
+  }
+
+  function schliesseFenster() {
+    if (typeof fenster.close === "function") fenster.close(); else fenster.removeAttribute("open");
+  }
+  fenster.querySelector(".schliessen").addEventListener("click", schliesseFenster);
+  fenster.addEventListener("click", function (e) { if (e.target === fenster) schliesseFenster(); });
+  fenster.addEventListener("close", raeumeAuf);
+
+  /* ---------- Termin ---------- */
+  var TAGE = ["Sunntig", "Mäntig", "Ziischtig", "Mittwuch", "Dunschtig", "Friitig", "Samschtig"];
+  var MONET = ["Januar", "Februar", "März", "April", "Mai", "Juni", "Juli", "Auguscht", "September", "Oktober", "Novämber", "Dezämber"];
+  function zwei(n) { return ("0" + n).slice(-2); }
+  function isoDatum(d) { return d.getFullYear() + "-" + zwei(d.getMonth() + 1) + "-" + zwei(d.getDate()); }
+  function parseDatum(s) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || "");
+    if (!m) return null;
+    var d = new Date(+m[1], +m[2] - 1, +m[3]);
+    return isNaN(d.getTime()) ? null : d;
+  }
+  function zeitOk(z) { return /^([01]\d|2[0-3]):[0-5]\d$/.test(z || ""); }
+  function schoenDatum(d) { return TAGE[d.getDay()] + ", " + d.getDate() + ". " + MONET[d.getMonth()] + " " + d.getFullYear(); }
+  function terminAus(datum, bisDatum, von, bis) {
+    var s = parseDatum(datum);
+    if (!s) return null;
+    var e = parseDatum(bisDatum) || s;
+    if (e < s) e = s;
+    if (!zeitOk(von)) von = "08:00";
+    if (!zeitOk(bis)) bis = "23:00";
+    if (isoDatum(s) === isoDatum(e) && bis <= von) e = new Date(s.getFullYear(), s.getMonth(), s.getDate() + 1);
+    return { start: s, ende: e, von: von, bis: bis };
+  }
+  function wannText(t) {
+    if (isoDatum(t.start) === isoDatum(t.ende)) return schoenDatum(t.start) + ", " + t.von + " bis " + t.bis;
+    return schoenDatum(t.start) + ", " + t.von + " bis " + schoenDatum(t.ende) + ", " + t.bis;
+  }
+  function icsZeit(d, z) { return isoDatum(d).replace(/-/g, "") + "T" + z.replace(":", "") + "00"; }
+  function terminLink(titel, t, info) {
+    var p = new URLSearchParams();
+    p.set("termin", "1"); p.set("t", titel);
+    p.set("d", isoDatum(t.start)); p.set("e", isoDatum(t.ende));
+    p.set("v", t.von); p.set("b", t.bis);
+    if (info) p.set("x", info);
+    return location.origin + location.pathname + "?" + p.toString();
+  }
+  function googleLink(titel, t, info) {
+    return "https://calendar.google.com/calendar/render?action=TEMPLATE&text=" + encodeURIComponent(titel) +
+      "&dates=" + icsZeit(t.start, t.von) + "/" + icsZeit(t.ende, t.bis) + "&ctz=Europe%2FZurich" +
+      (info ? "&details=" + encodeURIComponent(info) : "");
+  }
+  function falte(z) {
+    var out = "", n = 0;
+    for (var i = 0; i < z.length; i++) {
+      var c = z.charCodeAt(i);
+      var b = c < 0x80 ? 1 : c < 0x800 ? 2 : (c >= 0xD800 && c <= 0xDBFF) ? 4 : (c >= 0xDC00 && c <= 0xDFFF) ? 0 : 3;
+      if (b && n + b > 74) { out += "\r\n "; n = 1; }
+      out += z.charAt(i); n += b;
+    }
+    return out;
+  }
+  function icsText(titel, t, info) {
+    var esc = function (s) { return String(s).replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n"); };
+    var stamp = new Date().toISOString().replace(/[-:]/g, "").replace(/\.\d{3}/, "");
+    var z = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Advaentskalaender//Termin//DE", "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
+      "BEGIN:VTIMEZONE", "TZID:Europe/Zurich",
+      "BEGIN:DAYLIGHT", "TZOFFSETFROM:+0100", "TZOFFSETTO:+0200", "TZNAME:CEST", "DTSTART:19700329T020000", "RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=-1SU", "END:DAYLIGHT",
+      "BEGIN:STANDARD", "TZOFFSETFROM:+0200", "TZOFFSETTO:+0100", "TZNAME:CET", "DTSTART:19701025T030000", "RRULE:FREQ=YEARLY;BYMONTH=10;BYDAY=-1SU", "END:STANDARD",
+      "END:VTIMEZONE",
+      "BEGIN:VEVENT",
+      "SEQUENCE:0", "STATUS:CONFIRMED", "UID:" + stamp + "-" + Math.random().toString(36).slice(2, 10) + "@adventskalender",
+      "DTSTAMP:" + stamp,
+      "DTSTART;TZID=Europe/Zurich:" + icsZeit(t.start, t.von),
+      "DTEND;TZID=Europe/Zurich:" + icsZeit(t.ende, t.bis),
+      "SUMMARY:" + esc(titel)];
+    if (info) z.push("DESCRIPTION:" + esc(info));
+    z.push("END:VEVENT", "END:VCALENDAR");
+    return z.map(falte).join("\r\n") + "\r\n";
+  }
+  function ladeAbe(inhalt, name) {
+    var url = URL.createObjectURL(new Blob([inhalt], { type: "text/calendar;charset=utf-8" }));
+    var a = document.createElement("a");
+    a.href = url; a.download = name; a.style.display = "none";
+    document.body.appendChild(a); a.click();
+    setTimeout(function () { URL.revokeObjectURL(url); a.remove(); }, 10000);
+  }
+  function plusMinuten(datum, zeit, minuten) {
+    var d = parseDatum(datum);
+    if (!d) return { datum: "", zeit: "23:00" };
+    var m = (+zeit.slice(0, 2)) * 60 + (+zeit.slice(3, 5)) + minuten;
+    var tage = Math.floor(m / 1440); m = m % 1440;
+    var e = new Date(d.getFullYear(), d.getMonth(), d.getDate() + tage);
+    return { datum: isoDatum(e), zeit: zwei(Math.floor(m / 60)) + ":" + zwei(m % 60) };
+  }
+  function dauerText(min) {
+    var h = Math.floor(min / 60), m = min % 60;
+    if (!h) return m + " Minute";
+    return h + (h === 1 ? " Stund" : " Stunde") + (m ? " " + m + " Minute" : "");
+  }
+  function waBlock(w) {
+    var nr = String(E.whatsapp || "").replace(/[^\d]/g, "");
+    var box = el("div", "wa-box");
+    var a = el("a", "knopf wa-knopf");
+    a.appendChild(icon("i-chat"));
+    a.appendChild(document.createTextNode(ersetze(w.knopf || "Per WhatsApp schicke")));
+    a.href = "https://wa.me/" + nr + "?text=" + encodeURIComponent(ersetze(w.text));
+    a.target = "_blank"; a.rel = "noopener";
+    box.appendChild(a);
+    box.appendChild(el("p", "klein", nr ? "Es gaht WhatsApp uf, d Nachricht a mich isch scho vorbereitet." : "Es gaht WhatsApp uf. Wähl mich us, d Nachricht isch scho vorbereitet."));
+    return box;
+  }
+  function terminBlock(d, tag) {
+    var vorgabe = typeof d.termin === "object" && d.termin ? d.termin : {};
+    var dauer = parseInt(vorgabe.dauer, 10) > 0 ? parseInt(vorgabe.dauer, 10) : 0;
+    var einTag = !!vorgabe.einTag || dauer > 0;
+    var titel = ersetze(d.titel).trim() || ("Türli " + tag);
+    var info = "Us em Adväntskaländer, Türli " + tag + ".";
+    var dateiName = "termin-tuerli-" + tag + ".ics";
+    var box = el("div", "termin");
+    box.appendChild(el("h3", null, "Wänn wotsch das iilöse?"));
+    box.appendChild(el("p", "klein", "Wähl es Datum und schick mir grad en Kalendereintrag."));
+    var raster = el("div", "termin-raster");
+    function feld(label, typ, wert) {
+      var l = el("label", null, label), i = document.createElement("input");
+      i.type = typ; if (wert) i.value = wert;
+      l.appendChild(i); raster.appendChild(l); return i;
+    }
+    var heute = isoDatum(new Date());
+    var iDatum = feld("Datum", "date", ""); iDatum.min = heute;
+    var iBisDatum = null, iBis = null;
+    if (einTag) iDatum.parentNode.className = "ganz";
+    else { iBisDatum = feld("Bis Datum (freiwillig)", "date", ""); iBisDatum.min = heute; }
+    var iVon = feld(dauer ? "Startzyt" : "Vo", "time", zeitOk(vorgabe.von) ? vorgabe.von : "08:00");
+    if (dauer) iVon.parentNode.className = "ganz";
+    else iBis = feld("Bis", "time", zeitOk(vorgabe.bis) ? vorgabe.bis : "23:00");
+    iDatum.addEventListener("change", function () { if (iBisDatum) iBisDatum.min = iDatum.value || heute; });
+    box.appendChild(raster);
+    if (dauer) box.appendChild(el("p", "dauer-info", "Dauer: " + dauerText(dauer) + ". S Änd wird automatisch iitreit."));
+    var schick = el("button", "knopf", "Termin schicke"); schick.type = "button";
+    var fehler = el("p", "termin-fehler"); fehler.hidden = true;
+    var ok = el("p", "termin-ok"); ok.hidden = true;
+    box.appendChild(schick); box.appendChild(fehler); box.appendChild(ok);
+    function meldeOk(text) { ok.textContent = text; ok.hidden = false; }
+    schick.addEventListener("click", function () {
+      ok.hidden = true;
+      var von = zeitOk(iVon.value) ? iVon.value : "08:00", bis, bisDatum;
+      if (dauer) { var ende = plusMinuten(iDatum.value, von, dauer); bis = ende.zeit; bisDatum = ende.datum; }
+      else { bis = iBis.value; bisDatum = iBisDatum ? iBisDatum.value : ""; }
+      var t = terminAus(iDatum.value, bisDatum, von, bis);
+      if (!t) { fehler.textContent = "Bitte zersch es Datum wähle."; fehler.hidden = false; iDatum.focus(); return; }
+      fehler.hidden = true;
+      var text = "Ich ha mir en Termin für «" + titel + "» usgsuecht: " + wannText(t) + ".";
+      var ics = icsText(titel, t, info);
+      var datei = null, teilbar = false;
+      try { datei = new File([ics], dateiName, { type: "text/calendar" }); } catch (e) { datei = null; }
+      try { teilbar = !!(datei && navigator.canShare && navigator.canShare({ files: [datei] })); } catch (e) { teilbar = false; }
+      if (teilbar) {
+        navigator.share({ files: [datei], title: "Termin: " + titel, text: text })
+          .then(function () { meldeOk("Gschickt! Ich freu mich."); }, function () {});
+      } else {
+        ladeAbe(ics, dateiName);
+        meldeOk("D Kalenderdatei «" + dateiName + "» isch abeglade. Schick si mir per WhatsApp (als Dokument) oder Mail.");
+      }
+    });
+    return box;
+  }
+  function zeigeTerminSeite(p) {
+    document.body.classList.add("termin-modus");
+    document.getElementById("terminSeite").hidden = false;
+    var titel = String(p.get("t") || "Termin").slice(0, 140);
+    var info = String(p.get("x") || "").slice(0, 500);
+    var t = terminAus(p.get("d"), p.get("e"), p.get("v"), p.get("b"));
+    document.getElementById("tsTitel").textContent = titel;
+    document.getElementById("tsZrugg").href = location.pathname;
+    document.title = titel;
+    if (!t) {
+      document.getElementById("tsWann").textContent = "De Link isch leider nöd vollständig.";
+      document.getElementById("tsKnoepfe").hidden = true;
+      document.getElementById("tsHilfe").hidden = true;
+      return;
+    }
+    document.getElementById("tsWann").textContent = wannText(t);
+    document.getElementById("tsText").textContent = info;
+    var ics = document.getElementById("tsIcs");
+    ics.href = URL.createObjectURL(new Blob([icsText(titel, t, info)], { type: "text/calendar;charset=utf-8" }));
+    ics.download = "termin.ics";
+    document.getElementById("tsGoogle").href = googleLink(titel, t, info);
+  }
+
+  /* ---------- Vorschau im Editor ---------- */
+  if (typeof window.VORSCHAU_OEFFNE === "number") {
+    var vb = kalender.querySelector('[data-tag="' + window.VORSCHAU_OEFFNE + '"]');
+    if (vb) { vb.classList.add("offen"); vb.classList.remove("heute"); }
+    oeffneFenster(window.VORSCHAU_OEFFNE);
+  }
+
+
+  /* ---------- Code-Schutz für die Türli-Inhalte ---------- */
+  var SCHUTZ = typeof TUERCHEN_VERSCHLUESSELT !== "undefined" ? TUERCHEN_VERSCHLUESSELT : null;
+  var CODE_SPEICHER = "adventskalender-code-" + E.jahr;
+  var gesperrt = !!SCHUTZ, autoVersuch = null;
+  function normCode(s) { return String(s || "").trim().toLowerCase().normalize("NFC"); }
+  function b64zuBytes(s) {
+    var bin = atob(s), a = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) a[i] = bin.charCodeAt(i);
+    return a;
+  }
+  function entschluessle(code) {
+    if (!window.crypto || !crypto.subtle) return Promise.reject(new Error("kein-crypto"));
+    var enc = new TextEncoder();
+    return crypto.subtle.importKey("raw", enc.encode(normCode(code)), "PBKDF2", false, ["deriveKey"])
+      .then(function (basis) {
+        return crypto.subtle.deriveKey({ name: "PBKDF2", salt: b64zuBytes(SCHUTZ.salt), iterations: SCHUTZ.iter, hash: "SHA-256" },
+          basis, { name: "AES-GCM", length: 256 }, false, ["decrypt"]);
+      })
+      .then(function (key) { return crypto.subtle.decrypt({ name: "AES-GCM", iv: b64zuBytes(SCHUTZ.iv) }, key, b64zuBytes(SCHUTZ.daten)); })
+      .then(function (klar) { return JSON.parse(new TextDecoder().decode(klar)); });
+  }
+  function entsperre(liste) {
+    liste.forEach(function (t) { daten[t.tag] = t; });
+    gesperrt = false;
+  }
+  if (SCHUTZ) {
+    var gemerkt = null;
+    try { gemerkt = localStorage.getItem(CODE_SPEICHER); } catch (e) {}
+    if (gemerkt) {
+      autoVersuch = entschluessle(gemerkt).then(entsperre, function () {
+        try { localStorage.removeItem(CODE_SPEICHER); } catch (e) {}
+      }).then(function () { autoVersuch = null; });
+    }
+  }
+  function zeigeCodeFormular(tag) {
+    fTag.textContent = "Türli " + tag + " · " + tag + ". Dezämber";
+    fTitel.textContent = "Code iigä";
+    while (fInhalt.firstChild) fInhalt.removeChild(fInhalt.firstChild);
+    var form = el("form", "code-form");
+    form.appendChild(el("p", null, "D Türli sind mit emne Code gschützt. Gib de Code ii, wo du vo mir übercho hesch."));
+    if (SCHUTZ.hinweis) form.appendChild(el("p", "tipp", "Tipp: " + SCHUTZ.hinweis));
+    var inp = document.createElement("input");
+    inp.type = "password"; inp.autocomplete = "off"; inp.setAttribute("aria-label", "Code"); inp.placeholder = "Code";
+    form.appendChild(inp);
+    var zeigLabel = el("label", "zeile"), zeig = document.createElement("input");
+    zeig.type = "checkbox"; zeigLabel.appendChild(zeig); zeigLabel.appendChild(document.createTextNode("Code aazeige"));
+    zeig.addEventListener("change", function () { inp.type = zeig.checked ? "text" : "password"; });
+    form.appendChild(zeigLabel);
+    form.appendChild(el("p", "klein", "Din Code wird uf dem Grät gmerkt. Du muesch en nume eimal iigä."));
+    var knopf = el("button", "knopf", "Ufschliesse"); knopf.type = "submit";
+    var fehler = el("p", "termin-fehler"); fehler.hidden = true;
+    form.appendChild(knopf); form.appendChild(fehler);
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (!inp.value.trim()) { fehler.textContent = "Bitte de Code iigä."; fehler.hidden = false; inp.focus(); return; }
+      knopf.disabled = true; knopf.textContent = "Wird ufgschlosse …"; fehler.hidden = true;
+      var code = inp.value;
+      entschluessle(code).then(function (liste) {
+        entsperre(liste);
+        try { localStorage.setItem(CODE_SPEICHER, code); } catch (x) {}
+        oeffneFenster(tag);
+      }, function (err) {
+        knopf.disabled = false; knopf.textContent = "Ufschliesse";
+        fehler.textContent = err && err.message === "kein-crypto"
+          ? "De Browser cha das nöd entschlüssle. Bitte i Safari, Chrome oder Firefox ufmache."
+          : "De Code stimmt nöd. Probier nomal.";
+        fehler.hidden = false; inp.select();
+      });
+    });
+    fInhalt.appendChild(form);
+    if (typeof fenster.showModal === "function") { if (!fenster.open) fenster.showModal(); }
+    else fenster.setAttribute("open", "");
+    setTimeout(function () { inp.focus(); }, 50);
+  }
+
+  /* ---------- Termin-Link geöffnet? ---------- */
+  var linkParameter = new URLSearchParams(location.search);
+  if (linkParameter.get("termin")) zeigeTerminSeite(linkParameter);
+
+  /* ---------- Schnee ---------- */
+  var c = document.getElementById("schnee");
+  var ctx = c.getContext && c.getContext("2d");
+  if (ctx) {
+    var w = 0, h = 0, flocken = [];
+    var groesse = function () {
+      var dpr = Math.min(window.devicePixelRatio || 1, 2);
+      w = window.innerWidth; h = window.innerHeight;
+      c.width = w * dpr; c.height = h * dpr;
+      c.style.width = w + "px"; c.style.height = h + "px";
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+    };
+    var neueFlocke = function () {
+      return { x: Math.random() * w, y: Math.random() * h, r: Math.random() * 2.2 + 0.6,
+               v: Math.random() * 0.6 + 0.25, d: Math.random() * Math.PI * 2, a: Math.random() * 0.5 + 0.3 };
+    };
+    var zeichne = function () {
+      ctx.clearRect(0, 0, w, h);
+      ctx.fillStyle = "#ffffff";
+      for (var i = 0; i < flocken.length; i++) {
+        var f = flocken[i];
+        ctx.globalAlpha = f.a;
+        ctx.beginPath(); ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2); ctx.fill();
+      }
+      ctx.globalAlpha = 1;
+    };
+    var schritt = function () {
+      for (var i = 0; i < flocken.length; i++) {
+        var f = flocken[i];
+        f.y += f.v; f.d += 0.01; f.x += Math.sin(f.d) * 0.3;
+        if (f.y > h + 5) { f.y = -5; f.x = Math.random() * w; }
+      }
+      zeichne();
+      requestAnimationFrame(schritt);
+    };
+    groesse();
+    var anzahl = Math.round(Math.min(130, Math.max(40, (w * h) / 11000)));
+    for (var i = 0; i < anzahl; i++) flocken.push(neueFlocke());
+    window.addEventListener("resize", function () { groesse(); if (reduziert) zeichne(); });
+    if (reduziert) zeichne(); else requestAnimationFrame(schritt);
+  }
+})();
+</script>
+</body>
+</html>
